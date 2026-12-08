@@ -1,0 +1,6 @@
+{
+  "appId": "com.fashionhub.store",
+  "appName": "Fashion Hub",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}
